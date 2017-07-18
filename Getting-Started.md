@@ -4,3 +4,8 @@
     * Be sure to use the proper credentials here.
 1. ???
 1. Profit
+
+For the client (make sure you have `yarn` or `npm`):
+1. `cd client`
+1. `yarn upgrade`
+1. `yarn start`
